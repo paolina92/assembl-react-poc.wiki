@@ -1,38 +1,42 @@
-## Dependencies:
+## Dependencies
 
-### React
-Rendering views.
+### Rendering views
+* React
 
-### Redux
-State container.
+### State container
+* Redux
 
-### Bootstrap
-Reusable library of front-end components.
+### Reusable library of front-end components
+* Bootstrap
 
+## Dev Dependencies
 
-## Dev Dependencies:
+### Module bundler
+* Webpack
+* Webpack dev server
 
-### Webpack
-Webpack is a module bundler.
-Webpack dev server run the project on a local server.
+### ES2015 compiler
+* Babel
 
-### Babel
-Babel packages compile ES2015 to ES5.
+### Stylesheet compiler
+* SASS
 
-### Loaders
-Loaders are several plugins for Webpack that allows instantaneous live refresh without losing state.
-
-### SASS
-SASS packages compile SASS to CSS.
+### Live refresh
+* react-hot-loader
+* css-loader
+* style-loader
+* sass-loader
+* file-loader
+* url-loader
 
 ### Linters
-Babel and SASS linters improve code's quality.
+* eslint
 
 ### Async request and middleware
-Thunk
+* Thunk
 
 ### Unit tests
-Jest
-Nock
-redux-mock-store
-react-test-renderer
+* Jest
+* Nock
+* redux-mock-store
+* react-test-renderer
