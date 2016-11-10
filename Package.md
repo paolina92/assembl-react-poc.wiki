@@ -1,5 +1,3 @@
-# What packages are used by the application?
-
 ## Dependencies:
 
 ### React
