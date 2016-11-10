@@ -9,6 +9,9 @@
 ### Reusable library of front-end components
 * Bootstrap
 
+### I18n
+* react-redux-i18n
+
 ## Dev Dependencies
 
 ### Module bundler
