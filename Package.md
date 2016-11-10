@@ -1,8 +1,36 @@
+What packages are used by the application?
+
+## Dependencies:
+
+### React
+
+### Redux
+
+### Bootstrap
+
 ## Dev Dependencies:
 
-### Babel
-To use es2015
+### Webpack
+Webpack is a module bundler.
+Webpack dev server run the project on a local server.
 
-### EsLint
+### Babel
+Babel packages compile ES2015 to ES5.
 
 ### Loaders
+Loaders are several plugins for Webpack that allows instantaneous live refresh without losing state.
+
+### SASS
+SASS packages compile SASS to CSS.
+
+### Linters
+Babel and SASS linters improve code's quality.
+
+### Async request and middleware
+Thunk
+
+### Unit tests
+Jest
+Nock
+redux-mock-store
+react-test-renderer
