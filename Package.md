@@ -1,12 +1,16 @@
-What packages are used by the application?
+# What packages are used by the application?
 
 ## Dependencies:
 
 ### React
+Rendering views.
 
 ### Redux
+State container.
 
 ### Bootstrap
+Reusable library of front-end components.
+
 
 ## Dev Dependencies:
 
