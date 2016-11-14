@@ -1,3 +1,3 @@
-### Module: src.reducers.postReducer
+### Const: src.reducers.postReducer
 
 The post reducer manage the post's state.
