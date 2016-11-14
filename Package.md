@@ -1,30 +1,32 @@
-## Dependencies
+The package define all dependencies of the project
 
-### Rendering views
+### Dependencies
+
+#### Rendering views
 * React
 
-### State container
+#### State container
 * Redux
 
-### Reusable library of front-end components
+#### Reusable library of front-end components
 * Bootstrap
 
-### I18n
+#### I18n
 * react-redux-i18n
 
-## Dev Dependencies
+### Dev Dependencies
 
-### Module bundler
+#### Module bundler
 * Webpack
 * Webpack dev server
 
-### ES2015 compiler
+#### ES2015 compiler
 * Babel
 
-### Stylesheet compiler
+#### Stylesheet compiler
 * SASS
 
-### Live refresh
+#### Live refresh
 * react-hot-loader
 * css-loader
 * style-loader
@@ -32,13 +34,13 @@
 * file-loader
 * url-loader
 
-### Linters
+#### Linters
 * eslint
 
-### Async request and middleware
+#### Async request and middleware
 * Thunk
 
-### Unit tests
+#### Unit tests
 * Jest
 * Nock
 * redux-mock-store
