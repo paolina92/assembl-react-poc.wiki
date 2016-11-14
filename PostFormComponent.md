@@ -1,0 +1,1 @@
+### Class: PostFormComponent extends React.Component
