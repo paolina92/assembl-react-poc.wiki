@@ -1,0 +1,1 @@
+### Class: MessagesContainer extends React.Component
