@@ -1,4 +1,4 @@
-## Welcome to the assembl-react-poc wiki!
+## Welcome to the assembl-react-poc wiki
 
 ### Goal
 
