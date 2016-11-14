@@ -2,6 +2,7 @@
 
 Fetch posts from server, mock the response and create a recursive JSON tree.
 
+
 #### Function: fetchPosts
 
 Fetch posts from the server with a http request to the dedicated posts API.
@@ -10,6 +11,7 @@ Fetch posts from the server with a http request to the dedicated posts API.
 
 **Return**: The posts promise. -> Type: Function
 
+
 #### Function: _buildPost
 
 Get only data used by the app from the API response and build an array.
@@ -17,6 +19,7 @@ Get only data used by the app from the API response and build an array.
 **Param**: The response from the server. -> Type: JSON
 
 **Return**: The list of posts. -> Type: Array
+
 
 #### Function: _buildPostsTree
 
