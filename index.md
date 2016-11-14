@@ -1,4 +1,4 @@
-Module: src.index
+### Module: src.index
 
 Entry point of the app.
 
