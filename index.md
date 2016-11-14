@@ -1,5 +1,5 @@
 Entry point of the app.
 
-Creation of the store.
+Creation of the redux store.
 
-Render of the app.
+App DOM Rendering.
