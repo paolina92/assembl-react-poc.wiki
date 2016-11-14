@@ -1,3 +1,3 @@
-Module: src.routes
+### Module: src.routes
 
-The router display "page" component according to the location hash.
+The router display the corresponding "page" component according to the location hash.
