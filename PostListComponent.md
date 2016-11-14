@@ -1,0 +1,1 @@
+### Class: PostList extends React.Component
