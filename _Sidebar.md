@@ -1,6 +1,6 @@
-    package
-    src
-        index
-        routes
-        services
-            postService
+    - package
+    - src
+        -- index
+        -- routes
+        -- services
+            --- postService
