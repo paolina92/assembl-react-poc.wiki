@@ -1,3 +1,3 @@
-Const: src.reducers.discussionReducer
+### Const: src.reducers.discussionReducer
 
 The discussion reducer manage the discussion's state.
