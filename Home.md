@@ -7,7 +7,7 @@ Get Assembl posts from the server and display them in a webpack-react-redux sing
 ### Completed stacks
 
 * Define an architecture
-* Test and install frontend frameworks and ES2015
+* Test/configure frontend frameworks and ES2015
 * Use a middleware to manage async data
 * Create a recursive JSON tree of posts
 * Implement a localisation system
